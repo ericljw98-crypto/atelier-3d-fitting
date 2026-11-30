@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-30T11:08:16.048Z",
-  "generatedLocal": "2026-11-30 13:08:16",
+  "generatedAt": "2026-11-30T12:22:11.864Z",
+  "generatedLocal": "2026-11-30 14:22:11",
   "timeZone": "Europe/Kyiv",
   "source": "Symbol / Domino / Kameron 商品页实时抓取（含男装折扣与 Kameron 2 折深折）",
   "rateUahEur": 48.5,
   "total": 1379,
-  "ok": 1348,
+  "ok": 1347,
   "items": [
     {
       "id": "ua-PR-om-prada-24g1vsh-sinij-1ouhbf",
@@ -7199,14 +7199,14 @@
       "category": "outer",
       "fitScore": 91,
       "gender": "women",
-      "curUAH": 16133,
-      "origUAH": 53708,
-      "discountPct": 70,
-      "priceEUR": 333,
-      "priceCNY": 2597,
-      "priceNote": "平台价 16 133 грн（原价 53 708 грн，约 €333）",
-      "status": "ok",
-      "error": ""
+      "curUAH": 0,
+      "origUAH": 0,
+      "discountPct": 0,
+      "priceEUR": 0,
+      "priceCNY": 0,
+      "priceNote": "",
+      "status": "error",
+      "error": "页面未解析到现价"
     },
     {
       "id": "ua-WO-001frut5007-koricnevyj-1y3ra7",
