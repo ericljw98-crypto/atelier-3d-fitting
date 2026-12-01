@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T16:16:11.515Z",
-  "generatedLocal": "2026-12-01 18:16:11",
+  "generatedAt": "2026-12-01T18:12:31.057Z",
+  "generatedLocal": "2026-12-01 20:12:31",
   "timeZone": "Europe/Kyiv",
   "source": "Symbol / Domino / Kameron 商品页实时抓取（含男装折扣与 Kameron 2 折深折）",
   "rateUahEur": 48.5,
   "total": 1379,
-  "ok": 1345,
+  "ok": 1343,
   "items": [
     {
       "id": "ua-PR-om-prada-24g1vsh-sinij-1ouhbf",
@@ -5869,14 +5869,14 @@
       "category": "tops",
       "fitScore": 100,
       "gender": "women",
-      "curUAH": 17200,
-      "origUAH": 43050,
-      "discountPct": 60,
-      "priceEUR": 355,
-      "priceCNY": 2769,
-      "priceNote": "平台价 17 200 грн（原价 43 050 грн，约 €355）",
-      "status": "ok",
-      "error": ""
+      "curUAH": 0,
+      "origUAH": 0,
+      "discountPct": 0,
+      "priceEUR": 0,
+      "priceCNY": 0,
+      "priceNote": "",
+      "status": "error",
+      "error": "页面未解析到现价"
     },
     {
       "id": "ua-JS-j02gp0165j15391-cernyj-1cvo87",
@@ -10543,14 +10543,14 @@
       "category": "tops",
       "fitScore": 100,
       "gender": "women",
-      "curUAH": 20650,
-      "origUAH": 25800,
-      "discountPct": 20,
-      "priceEUR": 426,
-      "priceCNY": 3323,
-      "priceNote": "平台价 20 650 грн（原价 25 800 грн，约 €426）",
-      "status": "ok",
-      "error": ""
+      "curUAH": 0,
+      "origUAH": 0,
+      "discountPct": 0,
+      "priceEUR": 0,
+      "priceCNY": 0,
+      "priceNote": "",
+      "status": "error",
+      "error": "页面未解析到现价"
     },
     {
       "id": "ua-WM-mara-wkdmaster-zelenyj-1wc3ha",
