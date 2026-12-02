@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-02T16:05:10.793Z",
-  "generatedLocal": "2026-12-02 18:05:10",
+  "generatedAt": "2026-12-02T18:05:01.706Z",
+  "generatedLocal": "2026-12-02 20:05:01",
   "timeZone": "Europe/Kyiv",
   "source": "Symbol / Domino / Kameron 商品页实时抓取（含男装折扣与 Kameron 2 折深折）",
   "rateUahEur": 48.5,
   "total": 1379,
-  "ok": 1336,
+  "ok": 1335,
   "items": [
     {
       "id": "ua-PR-om-prada-24g1vsh-sinij-1ouhbf",
@@ -5242,14 +5242,14 @@
       "category": "outer",
       "fitScore": 91,
       "gender": "women",
-      "curUAH": 25449,
-      "origUAH": 84761,
-      "discountPct": 70,
-      "priceEUR": 525,
-      "priceCNY": 4095,
-      "priceNote": "平台价 25 449 грн（原价 84 761 грн，约 €525）",
-      "status": "ok",
-      "error": ""
+      "curUAH": 0,
+      "origUAH": 0,
+      "discountPct": 0,
+      "priceEUR": 0,
+      "priceCNY": 0,
+      "priceNote": "",
+      "status": "error",
+      "error": "页面未解析到现价"
     },
     {
       "id": "ua-ET-ro-wrma0006akh27-belyj-r8ogzu",
@@ -7199,14 +7199,14 @@
       "category": "outer",
       "fitScore": 91,
       "gender": "women",
-      "curUAH": 0,
-      "origUAH": 0,
-      "discountPct": 0,
-      "priceEUR": 0,
-      "priceCNY": 0,
-      "priceNote": "",
-      "status": "error",
-      "error": "页面未解析到现价"
+      "curUAH": 16037,
+      "origUAH": 53387,
+      "discountPct": 70,
+      "priceEUR": 331,
+      "priceCNY": 2582,
+      "priceNote": "平台价 16 037 грн（原价 53 387 грн，约 €331）",
+      "status": "ok",
+      "error": ""
     },
     {
       "id": "ua-WO-001frut5007-koricnevyj-1y3ra7",
@@ -23254,14 +23254,14 @@
       "category": "outer",
       "fitScore": 91,
       "gender": "women",
-      "curUAH": 13900,
-      "origUAH": 40800,
-      "discountPct": 66,
-      "priceEUR": 287,
-      "priceCNY": 2239,
-      "priceNote": "平台价 13 900 грн（原价 40 800 грн，约 €287）",
-      "status": "ok",
-      "error": ""
+      "curUAH": 0,
+      "origUAH": 0,
+      "discountPct": 0,
+      "priceEUR": 0,
+      "priceCNY": 0,
+      "priceNote": "",
+      "status": "error",
+      "error": "页面未解析到现价"
     },
     {
       "id": "ua-PN-cale-coat-beige-156012-l9jqlo",
